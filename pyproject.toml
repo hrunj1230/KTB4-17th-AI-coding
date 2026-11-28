@@ -1,0 +1,38 @@
+[project]
+name = "final-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "c2pa-python>=0.39.0",
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
+    "langfuse>=4,<5",
+    "langgraph>=1.2.24",
+    "mediapipe>=1.2.3",
+    "numpy==1.26.4",
+    "onnxruntime>=1.32.0",
+    "openai>=3.60.0",
+    "opencv-contrib-python>=4.11.0.86",
+    "pgvector>=0.5.1",
+    "pillow>=13.0.0",
+    "prometheus-fastapi-instrumentator>=8.1.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "sentry-sdk[fastapi]>=3.0.1",
+    "sqlalchemy[asyncio]>=2.1.9",
+    "tokenizers>=0.23.3",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[dependency-groups]
+dev = [
+    "aiosqlite>=0.22.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
